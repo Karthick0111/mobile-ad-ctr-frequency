@@ -1,0 +1,14 @@
+metric,value
+impressions,40428967
+clicks,6865066.0
+ctr,0.16980562476404604
+first_hour,2014-10-21 00:00:00
+last_hour,2014-10-30 23:00:00
+days,10
+placeholder_device_id_share,0.8251090857701113
+distinct_device_ids,2686408
+distinct_user_keys,11828854
+app_traffic_share,0.3610316583156824
+both_placeholders_share,0.0
+neither_placeholder_share,0.0
+distinct_ids,40428967

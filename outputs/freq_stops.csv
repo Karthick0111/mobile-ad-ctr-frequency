@@ -1,0 +1,91 @@
+window,curve,threshold,stop_k
+all,pooled,0.9,2.0
+all,reach >= 2,0.9,
+all,reach >= 5,0.9,
+all,reach >= 10,0.9,4.0
+all,reach >= 20,0.9,5.0
+all,reach >= 50,0.9,5.0
+all,pooled,0.85,3.0
+all,reach >= 2,0.85,
+all,reach >= 5,0.85,
+all,reach >= 10,0.85,7.0
+all,reach >= 20,0.85,8.0
+all,reach >= 50,0.85,9.0
+all,pooled,0.8,3.0
+all,reach >= 2,0.8,
+all,reach >= 5,0.8,
+all,reach >= 10,0.8,
+all,reach >= 20,0.8,
+all,reach >= 50,0.8,36.0
+all,pooled,0.75,4.0
+all,reach >= 2,0.75,
+all,reach >= 5,0.75,
+all,reach >= 10,0.75,
+all,reach >= 20,0.75,
+all,reach >= 50,0.75,
+all,pooled,0.5,
+all,reach >= 2,0.5,
+all,reach >= 5,0.5,
+all,reach >= 10,0.5,
+all,reach >= 20,0.5,
+all,reach >= 50,0.5,
+all,key: device_id,0.9,2.0
+all,key: device_id,0.85,3.0
+all,key: device_id,0.8,3.0
+all,key: device_id,0.75,4.0
+all,key: device_id,0.5,15.0
+all,key: ip + model,0.9,2.0
+all,key: ip + model,0.85,3.0
+all,key: ip + model,0.8,3.0
+all,key: ip + model,0.75,4.0
+all,key: ip + model,0.5,
+all,first seen after day 2,0.9,2.0
+all,first seen after day 2,0.85,3.0
+all,first seen after day 2,0.8,3.0
+all,first seen after day 2,0.75,3.0
+all,first seen after day 2,0.5,8.0
+day,pooled,0.9,2.0
+day,reach >= 2,0.9,
+day,reach >= 5,0.9,
+day,reach >= 10,0.9,5.0
+day,reach >= 20,0.9,8.0
+day,reach >= 50,0.9,20.0
+day,pooled,0.85,3.0
+day,reach >= 2,0.85,
+day,reach >= 5,0.85,
+day,reach >= 10,0.85,
+day,reach >= 20,0.85,17.0
+day,reach >= 50,0.85,42.0
+day,pooled,0.8,3.0
+day,reach >= 2,0.8,
+day,reach >= 5,0.8,
+day,reach >= 10,0.8,
+day,reach >= 20,0.8,
+day,reach >= 50,0.8,
+day,pooled,0.75,4.0
+day,reach >= 2,0.75,
+day,reach >= 5,0.75,
+day,reach >= 10,0.75,
+day,reach >= 20,0.75,
+day,reach >= 50,0.75,
+day,pooled,0.5,
+day,reach >= 2,0.5,
+day,reach >= 5,0.5,
+day,reach >= 10,0.5,
+day,reach >= 20,0.5,
+day,reach >= 50,0.5,
+day,key: device_id,0.9,2.0
+day,key: device_id,0.85,3.0
+day,key: device_id,0.8,3.0
+day,key: device_id,0.75,4.0
+day,key: device_id,0.5,31.0
+day,key: ip + model,0.9,2.0
+day,key: ip + model,0.85,3.0
+day,key: ip + model,0.8,3.0
+day,key: ip + model,0.75,4.0
+day,key: ip + model,0.5,
+day,first seen after day 2,0.9,2.0
+day,first seen after day 2,0.85,2.0
+day,first seen after day 2,0.8,3.0
+day,first seen after day 2,0.75,3.0
+day,first seen after day 2,0.5,7.0
